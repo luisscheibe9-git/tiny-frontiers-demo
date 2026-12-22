@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tiny Frontiers</title>
+<meta name="description" content="A short, friendly turn-based strategy game.">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="board" aria-label="Game map"></canvas>
+<div id="hud" hidden>
+  <div id="stats"></div>
+  <nav id="tools"><button id="bDev" hidden>Dev</button><button id="bMenu">Menu</button><button id="bRank">Players</button></nav>
+  <div id="toasts" aria-live="polite"></div>
+  <section id="card" hidden></section>
+  <div id="main"><button id="bTech"></button><button id="bNext"></button><button id="bEnd">End turn</button></div>
+</div>
+<div id="veil" hidden><div id="sheet" role="dialog" aria-modal="true"></div></div>
+<script src="js/engine.js"></script><script src="js/ai.js"></script><script src="js/photos.js"></script><script src="js/art.js"></script><script src="js/effects.js"></script><script src="js/render.js"></script><script src="js/sound.js"></script><script src="js/net.js"></script><script src="js/start.js"></script>
+</body>
+</html>
